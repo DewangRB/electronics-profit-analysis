@@ -1,0 +1,205 @@
+order_id,line_no,order_date,region,category,sub_category,quantity,sales,discount,profit
+EL-1058,1,2025-12-06,East,Audio,Speakers,7,593.93,0.3,-37.46
+EL-1062,2,2025-10-13,West,Accessories,Chargers,5,102.61,0.1,36.09
+EL-1089,2,2025-12-25,East,Accessories,Keyboards,2,96.97,0,32.53
+EL-1028,1,2025-10-06,East,Phones,Smartphones,3,1036.67,0.2,-19.14
+EL-1005,2,2025-07-13,North,Computers,Monitors,2,329.89,0.3,-42.29
+EL-1073,2,2025-01-02,East,Audio,Speakers,7,729.05,0.1,120.53
+EL-1080,1,2025-05-28,South,Accessories,Keyboards,6,181.41,0.3,16.31
+EL-1089,3,2025-12-25,East,Accessories,Keyboards,6,254.82,0.1,75.33
+EL-1107,1,2025-11-07,West,Audio,Headphones,4,265.76,0.2,32.47
+EL-1007,3,2025-05-19,South,Audio,Speakers,4,422.98,0.1,82.21
+EL-1024,2,2025-08-21,East,Phones,Smartphones,3,1228.54,0,220.0
+EL-1007,2,2025-05-19,South,Audio,Headphones,2,195.94,0,61.73
+EL-1089,2,2025-12-25,East,Accessories,Keyboards,2,96.97,0,32.53
+EL-1022,1,2025-10-09,North,Phones,Smartphones,1,336.97,0.3,-62.26
+EL-1066,1,2025-06-15,East,Phones,Phone Cases,4,59.76,0.3,12.99
+EL-1045,2,2025-10-22,West,Accessories,Chargers,4,85.91,0.1,28.59
+EL-1084,3,2025-05-09,South,Computers,Monitors,1,189.25,0.2,-1.02
+EL-1026,2,2025-07-26,North,Audio,Speakers,5,625.94,0,156.2
+EL-1030,1,2025-08-05,East,Phones,Smartphones,2,739.74,0.2,-25.54
+EL-1001,1,2025-11-24,North,Audio,Headphones,4,377.03,0,115.77
+EL-1063,3,2025-02-20,South,Audio,Headphones,1,93.73,0,28.88
+EL-1082,1,2025-12-04,West,Phones,Smartphones,3,1140.12,0.2,-6.9
+EL-1034,1,2025-07-30,South,Computers,Laptops,3,2578.64,0,398.0
+EL-1075,1,2025-08-22,North,Computers,Laptops,2,1400.31,0.2,-128.84
+EL-1028,2,2025-10-06,East,Computers,Laptops,2,1474.25,0,209.53
+EL-1068,1,2025-08-29,East,Audio,Speakers,6,694.36,0.1,118.71
+EL-1074,3,2025-06-12,West,Audio,Speakers,2,189.71,0.2,14.43
+EL-1033,2,2025-10-14,West,Accessories,Chargers,1,27.12,0,11.15
+EL-1067,1,2025-01-11,East,Phones,Smartphones,1,417.27,0.1,44.04
+EL-1039,1,2025-06-05,East,Accessories,Chargers,6,133.44,0.1,42.95
+EL-1087,1,2025-10-13,East,Accessories,Chargers,1,23.12,0,9.13
+EL-1011,1,2025-03-22,west,Audio,Headphones,3,223.87,0.1,50.87
+EL-1002,2,2025-10-07,North,Phones,Smartphones,3,1390.47,0,252.78
+EL-1006,1,2025-07-14,East,Audio,Speakers,3,339.08,0,85.0
+EL-1047,1,2025-06-17,South,Audio,Speakers,6,562.08,0.2,47.82
+EL-1060,1,2025-01-28,East,Computers,Laptops,3,1916.5,0.2,-115.16
+EL-1042,2,2025-03-10,WEST,Accessories,Keyboards,3,107.45,0.2,19.11
+EL-1044,1,2025-04-20,North,Accessories,Chargers,6,132.73,0.1,42.69
+EL-1103,2,2025-08-08,North,Audio,Speakers,6,773.26,0,203.1
+EL-1061,1,2025-10-23,North,Computers,Laptops,3,1540.62,0.3,-367.66
+EL-1109,1,2025-05-29,East,Phones,Smartphones,2,673.3,0.2,-20.06
+EL-1036,2,2025-05-23,East,Computers,Laptops,3,1601.2,0.3,-391.07
+EL-1067,2,2025-01-11,East,Computers ,Laptops,3,2550.84,0,404.98
+EL-1040,3,2025-08-31,South,Phones,Smartphones,1,322.01,0.3,-51.74
+EL-1088,2,2025-12-11,East,Audio,Speakers,4,443.7,0.1,78.25
+EL-1037,2,2025-09-19,North,Computers,Monitors,2,479.5,0,103.97
+EL-1035,1,2025-04-24,South,Audio,Speakers,5,515.65,0.2,32.96
+EL-1003,1,2025-04-23,West,Audio,Headphones,1,67.1,0.2,8.18
+EL-1112,3,2025-11-13,West,Audio,Speakers,3,369.59,0,96.55
+EL-1002,1,2025-10-07,North,Accessories,Chargers,1,23.59,0,9.44
+EL-1014,1,2025-02-13,West,Computers,Laptops,1,784.35,0.1,24.35
+EL-1046,3,2025-07-19,East,Accessories,Chargers,3,56.18,0.2,13.51
+EL-1009,1,2025-08-08, West ,Computers,Monitors,1,181.8,0.1,16.91
+EL-1099,2,2025-08-21,West,Computers,Laptops,3,1534.56,0.3,-330.39
+EL-1019,1,2025-10-23,West,Accessories,Keyboards,7,289.61,0,100.56
+EL-1071,2,2025-11-19,South,Phones,Phone Cases,8,115.31,0.3,23.11
+EL-1006,2,2025-07-14,East,PHONES,Phone Cases,3,51.24,0.1,19.85
+EL-1042,3,2025-03-10,West,Computers,Monitors,3,696.65,0,138.9
+EL-1054,1,2025-08-24, South ,Computers,Laptops,3,2225.0,0.1,109.21
+EL-1020,1,2025-08-05,West,Phones,Smartphones,3,1250.52,0.1,89.18
+EL-1091,1,2025-02-20,East,Audio,Speakers,1,112.56,0,27.56
+EL-1107,2,2025-11-07,West,Audio,Headphones,8,623.17,0.1,131.52
+EL-1101,1,2025-06-18,North,Audio,Speakers,7,701.71,0.2,65.78
+EL-1108,1,2025-11-03,North,Computers,Monitors,2,324.47,0.3,-42.92
+EL-1099,1,2025-08-21,West,Phones,Phone Cases,6,123.96,0,55.16
+EL-1114,1,2025-03-20,North,Accessories,Keyboards,8,302.97,0.2,56.19
+EL-1041,1,2025-08-22,West,Computers,Monitors,3,593.33,0.1,59.85
+EL-1097,1,2025-07-25,West,Phones,Phone Cases,8,126.56,0.2,41.57
+EL-1048,1,2025-01-27,East,Phones,Phone Cases,1,17.44,0.2,5.24
+EL-1038,3,2025-11-16,East,Computers,Laptops,3,2119.42,0.1,122.49
+EL-1005,1,2025-07-13,North,Audio,Headphones,6,505.88,0.1,103.23
+EL-1081,1,2025-12-20,East,Audio,Headphones,4,269.81,0.3,-4.25
+EL-1010,3,2025-02-26,South,Phones,Phone Cases,5,77.44,0.2,23.56
+EL-1071,3,2025-11-19,South,Audio,Headphones,5,448.42,0,134.03
+EL-1063,2,2025-02-20,South,Phones,Phone Cases,3,59.41,0,26.96
+EL-1035,2,2025-04-24,South,Computers,Monitors,2,472.06,0,103.23
+EL-1068,2,2025-08-29,East,Accessories,Keyboards,5,198.47,0.1,57.2
+EL-1071,2,2025-11-19,South,Phones,Phone Cases,8,115.31,0.3,23.11
+EL-1064,1,2025-08-21,North,Computers,Monitors,2,360.8,0.2,2.33
+EL-1054,2,2025-08-24,South,Accessories,Keyboards,8,376.63,0,128.33
+EL-1038,1,2025-11-16,East,Phones,Phone Cases,5,93.0,0.1,35.52
+EL-1101,2,2025-06-18,North,Audio,Headphones,6,540.8,0,154.77
+EL-1043,2,2025-05-03,,Phones,Phone Cases,3,58.6,0,25.56
+EL-1031,2,2025-08-15,West,Phones,Smartphones,2,752.99,0.1,55.71
+EL-1093,1,2025-10-11,South,Computers,Monitors,1,204.49,0,44.17
+EL-1038,2,2025-11-16,East,Audio,Headphones,3,278.91,0,82.32
+EL-1096,1,2025-02-02,West,Audio,Speakers,2,203.97,0.1,37.2
+EL-1070,1,2025-09-21,North,Accessories,Keyboards,7,316.16,0,112.21
+EL-1041,3,2025-08-22,West,Accessories,Keyboards,1,43.88,0.1,11.52
+EL-1020,2,2025-08-05,West,Audio,Speakers,2,225.13,0,58.07
+EL-1073,3,2025-01-02,East,Computers,Monitors,3,706.99,0,138.87
+EL-1112,1,2025-11-13,West,Audio,Speakers,2,221.08,0,56.91
+EL-1046,1,2025-07-19,East,Accessories,Chargers,3,65.03,0.2,17.51
+EL-1097,3,2025-07-25,West,Audio,Speakers,7,591.59,0.3,-34.9
+EL-1021,1,2025-08-05,South,Accessories,Keyboards,4,131.77,0.2,26.33
+EL-1059,3,2025-06-11,North,Audio,Headphones,1,66.62,0.2,7.12
+EL-1098,1,2025-11-06,West,Phones,Phone Cases,4,86.21,0,38.5
+EL-1075,2,2025-08-22,North,Audio,Headphones,6,476.04,0.1,97.8
+EL-1035,1,2025-04-24,South,Audio,Speakers,5,515.65,0.2,32.96
+EL-1004,1,2025-07-14,North,Audio,Speakers,5,502.05,0.2,38.38
+EL-1036,3,2025-05-23,East,Accessories,Chargers,6,115.53,0.2,29.37
+EL-1076,1,2025-09-07,North,Phones,Phone Cases,4,78.06,0.1,31.91
+EL-1084,2,2025-05-09, South ,Computers,Laptops,1,540.59,0.3,-125.39
+EL-1060,2,2025-01-28,East,Audio,Headphones,8,627.36,0.1,151.09
+EL-1065,1,2025-10-19,East,Phones,Phone Cases,8,149.75,0.1,60.89
+EL-1113,1,2025-04-10,East,Computers,Laptops,1,760.95,0,96.59
+EL-1052,2,2025-04-12,North,Phones,Phone Cases,1,19.71,0,8.77
+EL-1070,2,2025-09-21,North,Accessories,Keyboards,8,270.92,0.2,51.33
+EL-1079,2,2025-03-31,North,Audio,Headphones,8,649.35,0,202.72
+EL-1089,1,2025-12-25,East,Accessories,Chargers,2,54.46,0,21.36
+EL-1110,2,2025-12-27,South,Accessories,Keyboards,2,73.09,0.2,13.92
+EL-1032,1,2025-06-07,East,Audio,Speakers,4,446.42,0.1,76.75
+EL-1045,1,2025-10-22,West,Phones,Smartphones,2,880.2,0,172.22
+EL-1094,1,2025-05-09,South,Phones,Smartphones,1,476.1,0,80.71
+EL-1075,3,2025-08-22,North,Audio,Speakers,7,602.91,0.3,-25.11
+EL-1071,1,2025-11-19,South,Computers,Laptops,2,1455.05,0.1,40.99
+EL-1105,1,2025-06-24,South,Audio,Headphones,6,437.84,0.2,47.46
+EL-1029,1,2025-05-20,East,Computers,Monitors,3,684.75,0,146.62
+EL-1081,2,2025-12-20,East,Accessories,Chargers,6,148.3,0.1,48.22
+EL-1076,2,2025-09-07,North,Phones,Phone Cases,7,103.1,0.3,22.93
+EL-1041,2,2025-08-22,West,Phones,Smartphones,1,339.76,0.2,-4.36
+EL-1064,3,2025-08-21,North,Audio,Headphones,3,251.96,0,73.65
+EL-1056,2,2025-06-22,,Audio,Headphones,5,406.35,0.1,85.28
+EL-1062,1,2025-10-13,West,Computers,Monitors,3,713.92,0,137.0
+EL-1042,1,2025-03-10,West,Audio,Speakers,8,901.89,0.1,160.51
+EL-1091,2,2025-02-20,East,Accessories,Keyboards,2,83.3,0.1,23.46
+EL-1090,2,2025-08-03,South,Audio,Speakers,4,523.25,0,143.48
+EL-1017,1,2025-10-29,South,Phones,Phone Cases,1,21.62,0,10.04
+EL-1044,2,2025-04-20,North,Accessories,Chargers,7,124.56,0.3,18.77
+EL-1012,1,2025-11-24,,Audio,Speakers,3,342.05,0.1,61.22
+EL-1027,2,2025-07-22,South,Accessories,Keyboards,2,84.84,0,28.9
+EL-1025,1,2025-09-29,South,Phones,Phone Cases,3,54.82,0,25.46
+EL-1037,1,2025-09-19,North,Computers,Monitors,2,434.37,0,87.22
+EL-1033,1,2025-10-14,West,Computers,Laptops,1,700.95,0.2,-43.86
+EL-1070,3,2025-09-21,North,Audio,Headphones,8,574.24,0.2,60.96
+EL-1112,2,2025-11-13,West,Accessories,Chargers,2,48.1,0,18.93
+EL-1036,1,2025-05-23,East,Accessories,Chargers,6,96.92,0.3,15.67
+EL-1031,1,2025-08-15,West,Phones,Smartphones,1,484.48,0,95.03
+EL-1084,1,2025-05-09,South,Phones,Phone Cases,1,19.76,0,8.95
+EL-1077,1,2025-02-21,West,Audio,Headphones,1,95.33,0,27.81
+EL-1003,2,2025-04-23,West,Audio,Headphones,3,284.23,0,80.75
+EL-1055,1,2025-05-06,North,Accessories,Keyboards,4,146.01,0.2,28.36
+EL-1073,1,2025-01-02,East,Audio,Headphones,8,569.84,0.2,70.87
+EL-1063,1,2025-02-20,South,Computers,Monitors,2,368.84,0.1,36.17
+EL-1015,1,2025-09-28,West,Computers,Monitors,3,725.36,0,149.42
+EL-1104,1,2025-07-25,North,Phones,Smartphones,1,339.49,0.2,-9.58
+EL-1023,1,2025-09-06,West,Accessories,Chargers,1,22.51,0,8.91
+EL-1093,2,2025-10-11,South,Phones,Smartphones,2,668.84,0.2,-26.62
+EL-1057,2,2025-05-04,West,Phones,Smartphones,1,441.4,0,74.92
+EL-1079,1,2025-03-31,North,Accessories,Chargers,4,91.5,0.1,29.52
+EL-1096,2,2025-02-02,West,Audio,Headphones,8,587.24,0.1,142.21
+EL-1111,1,2025-12-30,West,Phones,Phone Cases,7,135.09,0,62.42
+EL-1024,1,2025-08-21,East,Accessories,Keyboards,3,127.38,0,42.33
+EL-1059,2,2025-06-11,North,Audio,Headphones,2,138.13,0.2,16.5
+EL-1046,2,2025-07-19,East,Phones ,Smartphones,2,836.41,0.1,60.43
+EL-1053,1,2025-09-17,East,Accessories,Chargers,8,218.43,0,88.56
+EL-1026,1,2025-07-26,North,Computers,Monitors,3,608.18,0.1,65.61
+EL-1083,1,2025-11-07,West,Computers,Monitors,3,498.33,0.2,-6.18
+EL-1013,1,2025-01-01,East,Phones,Smartphones,1,338.86,0.3,-53.59
+EL-1095,1,2025-06-15,North,Audio,Headphones,1,88.58,0,25.21
+EL-1115,1,2025-10-17,East,Audio,Speakers,3,357.76,0,94.9
+EL-1101,2,2025-06-18,North,Audio,Headphones,6,540.8,0,154.77
+EL-1040,2,2025-08-31,South,Computers,Monitors,3,700.47,0,130.21
+EL-1100,1,2025-02-17,West,Audio,Speakers,3,329.6,0.1,59.41
+EL-1058,2,2025-12-06,East,Accessories,Keyboards,5,212.87,0,76.39
+EL-1078,1,2025-07-11,West,Computers,Monitors,3,684.0,0,128.05
+EL-1016,1,2025-08-13,West,Computers,Monitors,1,198.93,0,40.22
+EL-1049,1,2025-01-11,South,Computers,Laptops,2,1458.42,0.1,48.37
+EL-1010,2,2025-02-26,South,Accessories,Keyboards,5,168.86,0.3,8.76
+EL-1050,1,2025-12-25,East,Computers,Laptops,3,2267.1,0.1,65.8
+EL-1110,1,2025-12-27,South,Audio,Speakers,2,251.62,0,64.78
+EL-1090,1,2025-08-03,South,Phones,Phone Cases,8,156.64,0.1,59.54
+EL-1008,1,2025-08-23,South,Computers,Laptops,1,644.99,0.2,-42.0
+EL-1085,1,2025-09-14,East,Audio,Headphones,8,483.35,0.3,7.16
+EL-1097,2,2025-07-25,West,Audio,Speakers,3,343.8,0,91.22
+EL-1051,1,2025-03-25,East,Phones,Smartphones,2,876.1,0.1,73.51
+EL-1060,3,2025-01-28,East,Audio,Headphones,8,657.41,0,197.01
+EL-1059,1,2025-06-11,North,Computers,Laptops,1,797.47,0,118.81
+EL-1043,1,2025-05-03,East,Phones,Phone Cases,5,96.72,0,45.04
+EL-1057,1,2025-05-04,West,Computers,Monitors,3,619.17,0.1,67.51
+EL-1056,1,2025-06-22,North,Audio,Speakers,3,314.59,0.1,52.89
+EL-1027,3,2025-07-22,South,Audio,Speakers,2,186.99,0.2,11.46
+EL-1088,1,2025-12-11,East,Accessories,Chargers,6,142.01,0,54.11
+EL-1074,1,2025-06-12,West,Accessories,Chargers,7,129.66,0.3,19.31
+EL-1074,2,2025-06-12,West,Computers,Laptops,2,1036.28,0.3,-217.57
+EL-1106,1,2025-01-27,South,Phones,Smartphones,3,1334.64,0,236.18
+EL-1064,2,2025-08-21,North,Computers,Monitors,2,415.78,0,77.32
+EL-1102,1,2025-09-04,South,Audio,Speakers,6,688.11,0,171.37
+EL-1040,1,2025-08-31,South,Phones,Phone Cases,5,92.39,0.1,35.32
+EL-1007,1,2025-05-19,South,Audio,Speakers,1,108.77,0,27.48
+EL-1029,2,2025-05-20,East,Accessories,Keyboards,5,168.4,0.3,9.28
+EL-1092,1,2025-01-11,North,Computers,Monitors,1,1656.2,0.2,2.18
+EL-1072,2,2025-08-22,south,Audio,Headphones,7,666.25,0,193.67
+EL-1013,2,2025-01-01,East,Audio,Headphones,4,387.22,0,123.09
+EL-1103,1,2025-08-08,North,Audio,Headphones,1,93.65,0,27.38
+EL-1052,1,2025-04-12,North,Computers,Monitors,1,190.14,0.1,22.53
+EL-1018,1,2025-02-06,South,Accessories,Keyboards,4,169.24,0.1,49.6
+EL-1065,2,2025-10-19,East,Accessories ,Keyboards,8,326.87,0,113.52
+EL-1010,1,2025-02-26,South,Computers,Laptops,3,2190.49,0,296.3
+EL-1027,1,2025-07-22,South,Audio,Headphones,8,756.27,0,213.95
+EL-1072,1,2025-08-22,South,Computers,Monitors,3,639.06,0.1,80.31
+EL-1069,1,2025-01-19,West,Audio,Speakers,5,656.42,0,168.15
+EL-1086,1,2025-02-28,West,Computers,Laptops,1,668.7,0.2,-37.32
+EL-1047,2,2025-06-17,South,Accessories,Chargers,5,99.41,0.2,25.84
