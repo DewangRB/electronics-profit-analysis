@@ -2,7 +2,7 @@
 -- Database : electronics.db (SQLite)
 -- Table    : order_lines (raw), order_lines_clean (view)
 -- Author   : Dewang Rangga Bentar (@DewangRB)
--- Date     : 2026-12-31
+-- Date     : 2027-01-01
 -- Purpose  : Profit margin analysis through a breakdown of several financial aspects.
 -- Run order: Import electronics_order_lines.csv into table order_lines first, then run top 
 --            to bottom: A quality checks, B cleaning view, C analysis, D extras, E validation,
